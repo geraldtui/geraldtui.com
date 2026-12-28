@@ -68,39 +68,75 @@ export default function ResumePage() {
 
       {/* Header block */}
       <header className="print-card rounded-2xl border border-white/10 bg-[#121212] p-8">
-        <p className="print-accent font-mono text-xs uppercase tracking-widest text-[#F5C451]">
-          CURRICULUM VITAE · 2026–2027
-        </p>
-        <h1 className="print-text-primary mt-2 text-3xl font-semibold tracking-tight text-[#F5F5F5] sm:text-4xl">
-          {siteConfig.name}
-        </h1>
-        <p className="print-text-secondary mt-2 text-base font-medium text-[#D4D4D8]">
-          {siteConfig.tagline}
-        </p>
+        <div className="print-header-row flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p className="print-accent font-mono text-xs uppercase tracking-widest text-[#F5C451]">
+              CURRICULUM VITAE · 2026–2027
+            </p>
+            <h1 className="print-text-primary mt-2 text-3xl font-semibold tracking-tight text-[#F5F5F5] sm:text-4xl">
+              {siteConfig.name}
+            </h1>
+            <p className="print-text-secondary mt-2 text-base font-medium text-[#D4D4D8]">
+              {siteConfig.tagline}
+            </p>
+          </div>
 
-        {/* Contact pills */}
-        <div className="mt-5 flex flex-wrap gap-2.5">
-          {contactPills.map((item) => {
-            const Icon = item.icon;
-            return (
-              <a
-                key={item.label}
-                href={item.href}
-                target={item.external ? "_blank" : undefined}
-                rel={item.external ? "noopener noreferrer" : undefined}
-                className="print-pill inline-flex items-center gap-2 rounded-full border border-white/12 bg-[#0B0B0B] px-3.5 py-1.5 font-mono text-xs text-[#E4E4E7] transition-colors hover:border-[#F5C451]/50 hover:text-[#F5C451]"
-              >
-                <Icon className="print-accent h-3.5 w-3.5 text-[#F5C451]" />
-                <span>{item.label}</span>
-              </a>
-            );
-          })}
+          {/* Vertical contact pills stack */}
+          <div className="grid shrink-0 grid-cols-1 gap-1.5">
+            {contactPills.map((item) => {
+              const Icon = item.icon;
+              return (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  target={item.external ? "_blank" : undefined}
+                  rel={item.external ? "noopener noreferrer" : undefined}
+                  className="print-pill inline-flex items-center gap-2 rounded-lg border border-white/12 bg-[#0B0B0B] px-3 py-1.5 font-mono text-[11px] text-[#E4E4E7] transition-colors hover:border-[#F5C451]/50 hover:text-[#F5C451]"
+                >
+                  <Icon className="print-accent h-3.5 w-3.5 shrink-0 text-[#F5C451]" />
+                  <span className="truncate">{item.label}</span>
+                </a>
+              );
+            })}
+          </div>
         </div>
 
         <p className="print-divider print-text-secondary mt-6 border-t border-white/10 pt-6 text-sm leading-relaxed text-[#A1A1AA]">
           {resume.summary}
         </p>
       </header>
+
+      {/* Technical Stack (first section on both web and print) */}
+      <section className="print-section print-keep-together mt-12">
+        <div className="print-heading flex items-center gap-2.5">
+          <Wrench className="print-accent h-4 w-4 text-[#F5C451]" />
+          <h2 className="print-accent font-mono text-xs font-bold uppercase tracking-widest text-[#F5C451]">
+            Technical Stack
+          </h2>
+        </div>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+          {resume.skills.map((skill) => (
+            <div
+              key={skill.group}
+              className="print-card rounded-2xl border border-white/10 bg-[#121212] p-5"
+            >
+              <h3 className="print-text-primary font-mono text-xs font-bold uppercase tracking-wider text-[#F5F5F5]">
+                {skill.group}
+              </h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {skill.items.map((item) => (
+                  <span
+                    key={item}
+                    className="print-pill rounded-lg border border-white/10 bg-[#0B0B0B] px-2.5 py-1 font-mono text-xs text-[#D4D4D8]"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* Work Experience */}
       <section className="print-section mt-12">
@@ -150,38 +186,6 @@ export default function ResumePage() {
                 ))}
               </ul>
             </article>
-          ))}
-        </div>
-      </section>
-
-      {/* Technical Stack (kept together cleanly on one page in print) */}
-      <section className="print-section print-keep-together mt-12">
-        <div className="print-heading flex items-center gap-2.5">
-          <Wrench className="print-accent h-4 w-4 text-[#F5C451]" />
-          <h2 className="print-accent font-mono text-xs font-bold uppercase tracking-widest text-[#F5C451]">
-            Technical Stack
-          </h2>
-        </div>
-        <div className="mt-5 grid gap-4 sm:grid-cols-2">
-          {resume.skills.map((skill) => (
-            <div
-              key={skill.group}
-              className="print-card rounded-2xl border border-white/10 bg-[#121212] p-5"
-            >
-              <h3 className="print-text-primary font-mono text-xs font-bold uppercase tracking-wider text-[#F5F5F5]">
-                {skill.group}
-              </h3>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {skill.items.map((item) => (
-                  <span
-                    key={item}
-                    className="print-pill rounded-lg border border-white/10 bg-[#0B0B0B] px-2.5 py-1 font-mono text-xs text-[#D4D4D8]"
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
-            </div>
           ))}
         </div>
       </section>

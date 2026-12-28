@@ -23,7 +23,7 @@ export const siteConfig = {
   location: "Rarotonga, Cook Islands",
   timezone: "CKT (UTC-10) · NZ, AU & US West Coast overlap",
   tagline: "Senior Cloud Infrastructure & Platform Engineer",
-  bio: "Senior Cloud Infrastructure & Platform Engineer with 13+ years across Fortune 500 and enterprise tech (Workday & Kiwiplan). I help engineering teams build resilient AWS, Kubernetes, and IaC foundations—and share candid lessons on tech careers and intentional living on YouTube.",
+  bio: "Senior Cloud Infrastructure & Platform Engineer with 13+ years across Fortune 500 and enterprise tech. I help engineering teams build resilient AWS, Kubernetes, and IaC foundations—and share candid lessons on tech careers and intentional living on YouTube.",
   links: {
     youtube: "https://www.youtube.com/@itsgeraldtui",
     github: "https://github.com/geraldtui",
@@ -41,8 +41,8 @@ export const siteConfig = {
       detail: "Sysadmin to Senior Platform",
     },
     {
-      value: "Workday",
-      label: "Fortune 500 Scale",
+      value: "Fortune 500",
+      label: "Enterprise Scale",
       detail: "Multi-region AWS & EKS",
     },
     {
@@ -168,15 +168,16 @@ export const siteConfig = {
       "Senior Cloud Infrastructure & Platform Engineer and former IT Manager with a Master of Information Technology (First Class Honours) and 13+ years across Fortune 500 cloud platforms and enterprise infrastructure. Specialized in AWS, Kubernetes (EKS), Terraform/Terragrunt, CI/CD governance, and practical AI-assisted engineering.",
     experiences: [
       {
-        role: "Independent Senior Cloud Infrastructure Contractor",
-        company: "Self-Employed (Remote for NZ Client)",
-        location: "Rarotonga, Cook Islands",
-        period: "2026 – Present",
+        role: "IT Ops Lead",
+        company: "Author-it",
+        location: "Remote",
+        period: "Aug 2026 – Present",
         summary:
-          "Operating independently from the Cook Islands, delivering senior cloud infrastructure, platform reliability, and automation engineering remotely for New Zealand enterprise clients.",
+          "Leading the stabilisation and modernisation of Author-it's core cloud and IT infrastructure, partnering directly with engineering leadership to strengthen operational reliability and delivery.",
         highlights: [
-          "Architecting and maintaining scalable cloud infrastructure, Infrastructure-as-Code, and developer platform workflows.",
-          "Building AI-augmented automation pipelines to accelerate engineering delivery and reduce operational toil.",
+          "Infrastructure Modernisation: Driving the stabilisation and modernisation of core production infrastructure, Infrastructure-as-Code, and automated operational workflows.",
+          "Operational Reliability & Support: Overseeing production reliability, incident response, and on-call operational readiness across critical services.",
+          "Technical Leadership: Partnering directly with executive leadership on infrastructure roadmap priorities, risk reduction, and engineering standards.",
         ],
       },
       {
