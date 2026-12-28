@@ -62,6 +62,14 @@ export default function ResumePage() {
           >
             github.com/geraldtui
           </a>
+          <a
+            href={siteConfig.links.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#F5F5F5] hover:text-[#F5C451]"
+          >
+            linkedin.com/in/geraldtui
+          </a>
         </div>
 
         <p className="mt-6 border-t border-white/10 pt-6 text-sm leading-relaxed text-[#A1A1AA]">

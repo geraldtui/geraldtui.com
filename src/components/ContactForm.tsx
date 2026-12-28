@@ -67,12 +67,44 @@ export function ContactForm() {
 
           <div className="mt-4 border-t border-white/10 pt-4">
             <p className="font-mono text-[11px] uppercase tracking-wider text-[#A1A1AA]">
-              Base & Timezone
+              Base &amp; Timezone
             </p>
             <p className="mt-1 text-sm text-[#D4D4D8]">{siteConfig.location}</p>
             <p className="mt-0.5 font-mono text-xs text-[#A1A1AA]">
               {siteConfig.timezone}
             </p>
+          </div>
+
+          <div className="mt-4 border-t border-white/10 pt-4">
+            <p className="font-mono text-[11px] uppercase tracking-wider text-[#A1A1AA]">
+              Social
+            </p>
+            <div className="mt-2 flex flex-wrap gap-3 font-mono text-xs">
+              <a
+                href={siteConfig.links.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#F5F5F5] hover:text-[#F5C451]"
+              >
+                LinkedIn ↗
+              </a>
+              <a
+                href={siteConfig.links.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#F5F5F5] hover:text-[#F5C451]"
+              >
+                YouTube ↗
+              </a>
+              <a
+                href={siteConfig.links.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#F5F5F5] hover:text-[#F5C451]"
+              >
+                GitHub ↗
+              </a>
+            </div>
           </div>
         </div>
       </div>

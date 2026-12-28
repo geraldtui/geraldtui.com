@@ -27,8 +27,7 @@ export const siteConfig = {
   links: {
     youtube: "https://www.youtube.com/@itsgeraldtui",
     github: "https://github.com/geraldtui",
-    // Add your LinkedIn URL here whenever ready:
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/geraldtui/",
   },
   availability: {
     badge: "AWS · Kubernetes · Terraform",

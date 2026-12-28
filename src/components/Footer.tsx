@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Github, Mail, Youtube } from "lucide-react";
+import { Github, Linkedin, Mail, Youtube } from "lucide-react";
 import { siteConfig } from "@/data/site";
 
 export function Footer() {
@@ -18,7 +18,7 @@ export function Footer() {
           </p>
         </div>
 
-        <div className="flex items-center gap-4">
+        <div className="flex flex-wrap items-center gap-3">
           <a
             href={siteConfig.links.youtube}
             target="_blank"
@@ -27,6 +27,15 @@ export function Footer() {
           >
             <Youtube className="h-4 w-4 text-[#F5C451]" />
             <span>YouTube</span>
+          </a>
+          <a
+            href={siteConfig.links.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-[#121212] px-3 py-2 text-xs text-[#D4D4D8] transition-colors hover:border-[#F5C451]/40 hover:text-white"
+          >
+            <Linkedin className="h-4 w-4 text-[#F5C451]" />
+            <span>LinkedIn</span>
           </a>
           <a
             href={siteConfig.links.github}
